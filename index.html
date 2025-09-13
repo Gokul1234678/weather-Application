@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader-container">
+        <div id="loader" class="loader"></div>
+    </div>
+    <div class="weather-container">
+        <div class="weather-card">
+            <div class="search-bar">
+                <input type="text" id="location" placeholder="Enter city " />
+                <button><img src="assets/search-icon.png" alt="" id="search-icon"></button>
+            </div>
+            <h3 id="error-message" style="color: red;"></h3>
+
+            <!-- <div id="loader-container">
+                <div id="loader" class="loader"></div>
+            </div> -->
+
+            <div class="weather-info">
+                <div class="icon">
+                    <img src="assets/welcome.gif" alt="Weather Icon" id="Weather_Icon" style="border-radius:30% ;" />
+                </div>
+                <h2 id="temp">To weather App</h2>
+                <h3 id="city"></h3>
+                <div class="coordinates">
+                    <p>Latitude: <span id="latitude">0</span></p>
+                    <p>Longitude: <span id="longitude">0</span></p>
+                </div>
+                <div class="extra-info">
+                    <div class="humidity">
+                        <img src="assets/thermometer.png" alt="Humidity Icon" />
+                        <p id="humidity">0% Humidity</p>
+                    </div>
+                    <div class="wind">
+                        <img src="assets/storm.png" alt="Wind Icon" />
+                        <p id="wind-speed">0 km/h Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
